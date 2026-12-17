@@ -67,6 +67,7 @@ const levels = [
     {
         html: `
             <h2>Corporate needs you to find the difference between this picture and this picture.</h2>
+            <h3>Hint: (Your cursor will change when you are hovering over the button)</h3>
             <div class="sub-stage3" aria-label="level three">
                 <div class="identical-images">
                     <img src="images/waldo-img.jpg" alt="Waldo Image 1">
